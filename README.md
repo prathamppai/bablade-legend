@@ -194,6 +194,11 @@ npm run build
 | `npm run lint` | ESLint with React hooks rules |
 | `npm run format` | Prettier (if configured) |
 
+## 🤝 Contributors
+
+- **Pratham Pai** ([@prathamppai](https://github.com/prathamppai)) — owner
+- **Claude** (AI coding assistant by Anthropic) — contributes through the Claude GitHub App. Mention `@claude` in an issue or PR comment to request changes; Claude opens a pull request for the owner to review and merge.
+
 ## 📄 License
 
 MIT License — feel free to use as inspiration for your own portfolio.
