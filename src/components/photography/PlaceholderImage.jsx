@@ -62,9 +62,9 @@ export default function PlaceholderImage({
           width: '72px',
           height: '72px',
           borderRadius: '50%',
-          background: 'rgba(255, 255, 255, 0.05)',
-          border: '1px solid rgba(255, 255, 255, 0.1)',
-          color: 'rgba(255, 255, 255, 0.6)',
+          background: 'color-mix(in srgb, var(--text-primary) 5%, transparent)',
+          border: '1px solid color-mix(in srgb, var(--text-primary) 10%, transparent)',
+          color: 'color-mix(in srgb, var(--text-primary) 60%, transparent)',
         }}
       >
         <Icon size={32} />
@@ -76,7 +76,7 @@ export default function PlaceholderImage({
             fontFamily: 'var(--font-display)',
             fontSize: '1.125rem',
             fontWeight: 500,
-            color: 'rgba(255, 255, 255, 0.8)',
+            color: 'color-mix(in srgb, var(--text-primary) 80%, transparent)',
           }}
         >
           {type === 'photo' ? 'Photography' : type === 'film' ? 'Filmmaking' : 'Visual Work'}
@@ -88,7 +88,7 @@ export default function PlaceholderImage({
             fontSize: '0.75rem',
             letterSpacing: '0.08em',
             textTransform: 'uppercase',
-            color: 'rgba(255, 255, 255, 0.4)',
+            color: 'color-mix(in srgb, var(--text-primary) 40%, transparent)',
           }}
         >
           Placeholder — replace with your work

@@ -1,75 +1,40 @@
-import HeroBackground from './HeroBackground'
-import HeroContent from './HeroContent'
-
 /**
- * Hero Section - Main landing section
+ * Hero — split, solid-colour layout inspired by the reference video:
+ * a flat accent panel with oversized type, and a full-height photo beside it.
  */
 export default function Hero() {
   return (
-    <section
-      id="hero"
-      className="hero-section"
-      aria-labelledby="hero-title"
-      style={{
-        position: 'relative',
-        minHeight: '100dvh',
-        width: '100%',
-        overflow: 'hidden',
-        background: 'var(--gradient-hero)',
-        display: 'flex',
-        alignItems: 'center',
-      }}
-    >
-      {/* Background Animation */}
-      <HeroBackground />
+    <section id="hero" className="hero" aria-labelledby="hero-title">
+      <div className="hero__panel">
+        <p className="hero__eyebrow">Pratham Pai — Technology meets creativity</p>
 
-      {/* Gradient Overlay */}
-      <div
-        className="hero-overlay"
-        style={{
-          position: 'absolute',
-          inset: 0,
-          zIndex: 1,
-          background: `
-            transparent,
-            transparent,
-            transparent
-          `,
-          pointerEvents: 'none',
-        }}
-      />
+        <h1 id="hero-title" className="hero__title">
+          Babladé
+          <span className="hero__title-line">Legend</span>
+        </h1>
 
-      {/* Grid Pattern */}
-      <div
-        className="hero-grid"
-        style={{
-          position: 'absolute',
-          inset: 0,
-          zIndex: 2,
-          backgroundImage: `
-            transparent,
-            transparent
-          `,
-          backgroundSize: '60px 60px',
-          pointerEvents: 'none',
-        }}
-      />
+        <div className="hero__footer">
+          <p className="hero__roles">
+            Student • Technology Enthusiast • Photographer • Filmmaker • Creative Coder
+          </p>
+          <div className="hero__actions">
+            <a href="#projects" className="hero__btn hero__btn--solid">
+              Explore projects <span aria-hidden="true">→</span>
+            </a>
+            <a href="#about" className="hero__btn">
+              About me
+            </a>
+          </div>
+        </div>
+      </div>
 
-      {/* Content */}
-      <HeroContent />
+      <figure className="hero__photo">
+        <img src="/bablade.jpg" alt="Pratham Pai — Babladé Legend" />
+      </figure>
 
-      {/* Noise Texture */}
-      <div
-        className="hero-noise"
-        style={{
-          position: 'absolute',
-          inset: 0,
-          zIndex: 5,
-          opacity: 0.02,
-          pointerEvents: 'none',
-          backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E")`,
-        }}
-      />
+      <a href="#about" className="hero__scroll" aria-label="Scroll to about">
+        Scroll ↓
+      </a>
     </section>
   )
 }

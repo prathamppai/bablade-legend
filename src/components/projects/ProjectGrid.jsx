@@ -50,19 +50,19 @@ export default function ProjectGrid({ repos, featuredCount = 6 }) {
               letterSpacing: '0.04em',
               textTransform: 'uppercase',
               color: 'var(--electric-blue)',
-              background: 'rgba(0, 212, 255, 0.1)',
-              border: '1px solid rgba(0, 212, 255, 0.3)',
+              background: 'color-mix(in srgb, var(--electric-blue) 10%, transparent)',
+              border: '1px solid color-mix(in srgb, var(--electric-blue) 30%, transparent)',
               borderRadius: '9999px',
               textDecoration: 'none',
               transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.background = 'rgba(0, 212, 255, 0.2)'
+              e.currentTarget.style.background = 'color-mix(in srgb, var(--electric-blue) 20%, transparent)'
               e.currentTarget.style.transform = 'translateY(-2px)'
-              e.currentTarget.style.boxShadow = '0 8px 32px rgba(0, 212, 255, 0.2)'
+              e.currentTarget.style.boxShadow = '0 8px 32px color-mix(in srgb, var(--electric-blue) 20%, transparent)'
             }}
             onMouseLeave={(e) => {
-              e.currentTarget.style.background = 'rgba(0, 212, 255, 0.1)'
+              e.currentTarget.style.background = 'color-mix(in srgb, var(--electric-blue) 10%, transparent)'
               e.currentTarget.style.transform = 'translateY(0)'
               e.currentTarget.style.boxShadow = 'none'
             }}

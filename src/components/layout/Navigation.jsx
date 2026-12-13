@@ -63,11 +63,11 @@ export default function Navigation() {
           justifyContent: 'space-between',
           transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
           background: scrolled
-            ? 'rgba(10, 10, 20, 0.95)'
-            : 'rgba(10, 10, 20, 0.8)',
+            ? 'color-mix(in srgb, var(--bg-primary) 95%, transparent)'
+            : 'color-mix(in srgb, var(--bg-primary) 80%, transparent)',
           backdropFilter: scrolled ? 'blur(20px)' : 'blur(10px)',
           borderBottom: scrolled
-            ? '1px solid rgba(139, 92, 246, 0.2)'
+            ? '1px solid color-mix(in srgb, var(--soft-purple) 20%, transparent)'
             : 'none',
         }}
       >
@@ -89,10 +89,6 @@ export default function Navigation() {
           aria-label="Babladé Legend - Home"
         >
           <span style={{
-            background: 'var(--bg-secondary)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text',
           }}>
             BABLADÉ
           </span>
@@ -185,20 +181,20 @@ export default function Navigation() {
                 width: '36px',
                 height: '36px',
                 borderRadius: '50%',
-                background: 'rgba(255, 255, 255, 0.03)',
-                border: '1px solid rgba(139, 92, 246, 0.2)',
+                background: 'color-mix(in srgb, var(--text-primary) 3%, transparent)',
+                border: '1px solid color-mix(in srgb, var(--soft-purple) 20%, transparent)',
                 color: 'var(--text-secondary)',
                 transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.background = 'rgba(139, 92, 246, 0.2)'
-                e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.5)'
+                e.currentTarget.style.background = 'color-mix(in srgb, var(--soft-purple) 20%, transparent)'
+                e.currentTarget.style.borderColor = 'color-mix(in srgb, var(--soft-purple) 50%, transparent)'
                 e.currentTarget.style.color = 'var(--electric-blue)'
                 e.currentTarget.style.transform = 'translateY(-2px)'
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
-                e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.2)'
+                e.currentTarget.style.background = 'color-mix(in srgb, var(--text-primary) 3%, transparent)'
+                e.currentTarget.style.borderColor = 'color-mix(in srgb, var(--soft-purple) 20%, transparent)'
                 e.currentTarget.style.color = 'var(--text-secondary)'
                 e.currentTarget.style.transform = 'translateY(0)'
               }}
@@ -243,7 +239,7 @@ export default function Navigation() {
           position: 'fixed',
           inset: 0,
           zIndex: 1100,
-          background: 'rgba(10, 10, 20, 0.98)',
+          background: 'color-mix(in srgb, var(--bg-primary) 98%, transparent)',
           backdropFilter: 'blur(20px)',
           display: isOpen ? 'flex' : 'none',
           flexDirection: 'column',
@@ -285,7 +281,7 @@ export default function Navigation() {
             alignItems: 'center',
             justifyContent: 'space-between',
             padding: '1rem 1.5rem',
-            borderBottom: '1px solid rgba(139, 92, 246, 0.2)',
+            borderBottom: '1px solid color-mix(in srgb, var(--soft-purple) 20%, transparent)',
           }}
           onClick={(e) => e.stopPropagation()}
         >
@@ -306,10 +302,6 @@ export default function Navigation() {
             onClick={closeMenu}
           >
             <span style={{
-              background: 'var(--bg-secondary)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
             }}>
               BABLADÉ
             </span>
@@ -382,19 +374,19 @@ export default function Navigation() {
                     letterSpacing: '0.02em',
                     textTransform: 'uppercase',
                     borderRadius: '12px',
-                    background: 'rgba(255, 255, 255, 0.02)',
+                    background: 'color-mix(in srgb, var(--text-primary) 2%, transparent)',
                     border: '1px solid transparent',
                     transition: 'all 0.2s ease',
                     touchAction: 'manipulation',
                   }}
                   onMouseEnter={(e) => {
                     e.target.style.color = 'var(--text-primary)'
-                    e.target.style.background = 'rgba(139, 92, 246, 0.1)'
-                    e.target.style.borderColor = 'rgba(139, 92, 246, 0.3)'
+                    e.target.style.background = 'color-mix(in srgb, var(--soft-purple) 10%, transparent)'
+                    e.target.style.borderColor = 'color-mix(in srgb, var(--soft-purple) 30%, transparent)'
                   }}
                   onMouseLeave={(e) => {
                     e.target.style.color = 'var(--text-secondary)'
-                    e.target.style.background = 'rgba(255, 255, 255, 0.02)'
+                    e.target.style.background = 'color-mix(in srgb, var(--text-primary) 2%, transparent)'
                     e.target.style.borderColor = 'transparent'
                   }}
                 >
@@ -409,7 +401,7 @@ export default function Navigation() {
             style={{
               marginTop: '1.5rem',
               paddingTop: '1.5rem',
-              borderTop: '1px solid rgba(139, 92, 246, 0.2)',
+              borderTop: '1px solid color-mix(in srgb, var(--soft-purple) 20%, transparent)',
               display: 'flex',
               gap: '0.875rem',
               justifyContent: 'center',
@@ -434,21 +426,21 @@ export default function Navigation() {
                   width: '48px',
                   height: '48px',
                   borderRadius: '50%',
-                  background: 'rgba(255, 255, 255, 0.03)',
-                  border: '1px solid rgba(139, 92, 246, 0.2)',
+                  background: 'color-mix(in srgb, var(--text-primary) 3%, transparent)',
+                  border: '1px solid color-mix(in srgb, var(--soft-purple) 20%, transparent)',
                   color: 'var(--text-secondary)',
                   transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
                   touchAction: 'manipulation',
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.background = 'rgba(139, 92, 246, 0.2)'
-                  e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.5)'
+                  e.currentTarget.style.background = 'color-mix(in srgb, var(--soft-purple) 20%, transparent)'
+                  e.currentTarget.style.borderColor = 'color-mix(in srgb, var(--soft-purple) 50%, transparent)'
                   e.currentTarget.style.color = 'var(--electric-blue)'
                   e.currentTarget.style.transform = 'translateY(-2px)'
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
-                  e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.2)'
+                  e.currentTarget.style.background = 'color-mix(in srgb, var(--text-primary) 3%, transparent)'
+                  e.currentTarget.style.borderColor = 'color-mix(in srgb, var(--soft-purple) 20%, transparent)'
                   e.currentTarget.style.color = 'var(--text-secondary)'
                   e.currentTarget.style.transform = 'translateY(0)'
                 }}

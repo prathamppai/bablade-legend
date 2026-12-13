@@ -156,8 +156,8 @@ export default function Projects() {
                   width: '40px',
                   height: '40px',
                   borderRadius: '10px',
-                  background: 'rgba(0, 212, 255, 0.15)',
-                  border: '1px solid rgba(0, 212, 255, 0.3)',
+                  background: 'color-mix(in srgb, var(--electric-blue) 15%, transparent)',
+                  border: '1px solid color-mix(in srgb, var(--electric-blue) 30%, transparent)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -203,8 +203,8 @@ export default function Projects() {
                   width: '40px',
                   height: '40px',
                   borderRadius: '10px',
-                  background: 'rgba(139, 92, 246, 0.15)',
-                  border: '1px solid rgba(139, 92, 246, 0.3)',
+                  background: 'color-mix(in srgb, var(--soft-purple) 15%, transparent)',
+                  border: '1px solid color-mix(in srgb, var(--soft-purple) 30%, transparent)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -319,7 +319,7 @@ export default function Projects() {
                 fontSize: '0.9375rem',
                 fontWeight: 500,
                 color: 'var(--text-secondary)',
-                background: 'rgba(255, 255, 255, 0.03)',
+                background: 'color-mix(in srgb, var(--text-primary) 3%, transparent)',
                 border: '1px solid var(--border-subtle)',
                 borderRadius: '9999px',
                 textDecoration: 'none',
@@ -327,14 +327,14 @@ export default function Projects() {
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.color = 'var(--text-primary)'
-                e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.5)'
-                e.currentTarget.style.background = 'rgba(139, 92, 246, 0.1)'
+                e.currentTarget.style.borderColor = 'color-mix(in srgb, var(--soft-purple) 50%, transparent)'
+                e.currentTarget.style.background = 'color-mix(in srgb, var(--soft-purple) 10%, transparent)'
                 e.currentTarget.style.transform = 'translateY(-2px)'
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.color = 'var(--text-secondary)'
                 e.currentTarget.style.borderColor = 'var(--border-subtle)'
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
+                e.currentTarget.style.background = 'color-mix(in srgb, var(--text-primary) 3%, transparent)'
                 e.currentTarget.style.transform = 'translateY(0)'
               }}
             >

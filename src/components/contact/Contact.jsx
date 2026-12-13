@@ -54,7 +54,7 @@ export default function Contact() {
                 height: '64px',
                 borderRadius: '50%',
                 background: 'var(--bg-secondary)',
-                border: '1px solid rgba(139, 92, 246, 0.3)',
+                border: '1px solid color-mix(in srgb, var(--soft-purple) 30%, transparent)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -126,7 +126,7 @@ export default function Contact() {
                   width: '56px',
                   height: '56px',
                   borderRadius: '50%',
-                  background: 'rgba(255, 255, 255, 0.03)',
+                  background: 'color-mix(in srgb, var(--text-primary) 3%, transparent)',
                   border: '1px solid var(--border-subtle)',
                   color: social.color,
                   textDecoration: 'none',
@@ -142,7 +142,7 @@ export default function Contact() {
                   e.currentTarget.style.boxShadow = `0 16px 48px ${social.color}40`
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
+                  e.currentTarget.style.background = 'color-mix(in srgb, var(--text-primary) 3%, transparent)'
                   e.currentTarget.style.borderColor = 'var(--border-subtle)'
                   e.currentTarget.style.color = social.color
                   e.currentTarget.style.transform = 'translateY(0) scale(1)'
@@ -215,15 +215,15 @@ export default function Contact() {
               borderRadius: '9999px',
               textDecoration: 'none',
               transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
-              boxShadow: '0 8px 32px rgba(0, 212, 255, 0.3)',
+              boxShadow: '0 8px 32px color-mix(in srgb, var(--electric-blue) 30%, transparent)',
             }}
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = 'translateY(-3px)'
-              e.currentTarget.style.boxShadow = '0 16px 48px rgba(0, 212, 255, 0.4), 0 0 60px rgba(139, 92, 246, 0.3)'
+              e.currentTarget.style.boxShadow = '0 16px 48px color-mix(in srgb, var(--electric-blue) 40%, transparent), 0 0 60px color-mix(in srgb, var(--soft-purple) 30%, transparent)'
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.transform = 'translateY(0)'
-              e.currentTarget.style.boxShadow = '0 8px 32px rgba(0, 212, 255, 0.3)'
+              e.currentTarget.style.boxShadow = '0 8px 32px color-mix(in srgb, var(--electric-blue) 30%, transparent)'
             }}
           >
             Explore My Work

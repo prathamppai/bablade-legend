@@ -6,32 +6,11 @@
   inset: 0;
   pointer-events: none;
   z-index: 9500;
-  opacity: 0;
-  transition: opacity 0.3s ease;
 }
-.liquid-cursor.is-active { opacity: 1; }
-.liquid-cursor__group {
-  position: absolute;
-  inset: 0;
+.liquid-cursor__canvas {
+  display: block;
   filter: url(#liquid-goo);
 }
-.liquid-cursor__blob {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--electric-blue);
-  will-change: transform;
-  transition: width 0.25s ease, height 0.25s ease;
-}
-.liquid-cursor__blob--main {
-  width: 14px;
-  height: 14px;
-}
-.liquid-cursor.is-hovering .liquid-cursor__blob { width: 44px; height: 44px; }
-.liquid-cursor.is-hovering .liquid-cursor__blob--main { width: 22px; height: 22px; }
 @media (pointer: coarse), (prefers-reduced-motion: reduce) {
   .liquid-cursor { display: none; }
 }
@@ -106,7 +85,7 @@
 .photo-ribbon__card {
   position: relative;
   flex: 0 0 auto;
-  height: min(62vh, 560px);
+  height: min(70vh, 660px);
   margin: 0;
   overflow: hidden;
   border-radius: 16px;
@@ -133,4 +112,138 @@
 }
 @media (max-width: 640px) {
   .photo-ribbon__card { height: 52vh; }
+}
+
+/* ========================================
+   Hero — solid colour split layout
+   ======================================== */
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow: hidden;
+}
+.hero__panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(5.5rem, 12vh, 8rem) clamp(1.25rem, 4vw, 4rem) clamp(2rem, 5vh, 3.5rem);
+  background: var(--electric-blue);
+  color: var(--bg-primary);
+}
+.hero__eyebrow {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.hero__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(4rem, 12.5vw, 11rem);
+  line-height: 0.86;
+  letter-spacing: -0.035em;
+  text-transform: uppercase;
+  color: var(--bg-primary);
+}
+.hero__title-line { display: block; }
+.hero__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.hero__roles {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  max-width: 36ch;
+}
+.hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.hero__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.75rem 1.25rem;
+  border: 2px solid var(--bg-primary);
+  border-radius: 9999px;
+  color: var(--bg-primary);
+  font-family: var(--font-display);
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+.hero__btn--solid { background: var(--bg-primary); color: var(--electric-blue); }
+.hero__btn:hover { background: var(--text-primary); color: var(--bg-primary); border-color: var(--text-primary); }
+.hero__photo {
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+.hero__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+.hero__scroll {
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 9999px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  z-index: 2;
+}
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; grid-template-rows: auto 52vh; }
+  .hero__panel { min-height: 62vh; }
+  .hero__title { font-size: clamp(3.5rem, 19vw, 6rem); }
+}
+
+.photo-ribbon__meta {
+  position: absolute;
+  left: clamp(1.25rem, 4vw, 4rem);
+  right: clamp(1.25rem, 4vw, 4rem);
+  bottom: 2rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+}
+.photo-ribbon__bar {
+  flex: 1;
+  height: 2px;
+  background: var(--border-default);
+  overflow: hidden;
+}
+.photo-ribbon__bar i {
+  display: block;
+  height: 100%;
+  background: var(--electric-blue);
+  transform-origin: left center;
+  transform: scaleX(0);
 }
