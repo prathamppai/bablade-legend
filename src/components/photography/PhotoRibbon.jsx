@@ -64,7 +64,7 @@ export default function PhotoRibbon({ photos }) {
     <div
       ref={outerRef}
       className="photo-ribbon"
-      style={{ height: `${Math.max(1, photos.length) * 55 + 100}vh` }}
+      style={{ height: `${Math.max(1, photos.length) * 32 + 80}vh` }}
     >
       <div className="photo-ribbon__pin">
         <div className="photo-ribbon__meta" aria-hidden="true">
