@@ -80,7 +80,7 @@ export default function PhotoRibbon({ photos }) {
                 className="photo-ribbon__card"
                 style={{ aspectRatio: photo.aspect }}
               >
-                <img src={photo.src} alt={photo.alt} loading="lazy" draggable="false" />
+                <img src={photo.src} alt={photo.alt} loading="eager" decoding="async" draggable="false" />
                 <figcaption>{String(i + 1).padStart(2, '0')}</figcaption>
               </figure>
             ))}
