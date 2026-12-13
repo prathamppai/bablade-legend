@@ -79,7 +79,7 @@ export default function ProjectLoader({ count = 6 }) {
                 justifyContent: 'space-between',
                 padding: '1rem 1.5rem 1.5rem',
                 borderTop: '1px solid var(--border-subtle)',
-                background: 'rgba(255, 255, 255, 0.02)',
+                background: 'color-mix(in srgb, var(--text-primary) 2%, transparent)',
               }}
             >
               <div style={{ display: 'flex', gap: '0.75rem' }}>

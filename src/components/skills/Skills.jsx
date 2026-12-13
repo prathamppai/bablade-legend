@@ -8,8 +8,8 @@ const SKILL_CATEGORIES = [
     label: 'Linux & Operating Systems',
     icon: LinuxIcon,
     color: 'var(--electric-blue)',
-    bgColor: 'rgba(0, 212, 255, 0.1)',
-    borderColor: 'rgba(0, 212, 255, 0.3)',
+    bgColor: 'color-mix(in srgb, var(--electric-blue) 10%, transparent)',
+    borderColor: 'color-mix(in srgb, var(--electric-blue) 30%, transparent)',
     skills: [
       { name: 'Arch Linux', description: 'Daily driver, manual installation & maintenance' },
       { name: 'Window Managers', description: 'Hyprland, i3, bspwm — tiling workflows' },
@@ -24,8 +24,8 @@ const SKILL_CATEGORIES = [
     label: 'Programming & Development',
     icon: CodeIcon,
     color: 'var(--soft-purple)',
-    bgColor: 'rgba(139, 92, 246, 0.1)',
-    borderColor: 'rgba(139, 92, 246, 0.3)',
+    bgColor: 'color-mix(in srgb, var(--soft-purple) 10%, transparent)',
+    borderColor: 'color-mix(in srgb, var(--soft-purple) 30%, transparent)',
     skills: [
       { name: 'JavaScript / TypeScript', description: 'Modern ES6+, type-safe development' },
       { name: 'React & Ecosystem', description: 'Hooks, Context, Suspense, Next.js basics' },
@@ -40,8 +40,8 @@ const SKILL_CATEGORIES = [
     label: 'Artificial Intelligence',
     icon: BrainIcon,
     color: 'var(--text-accent-violet)',
-    bgColor: 'rgba(167, 139, 250, 0.1)',
-    borderColor: 'rgba(167, 139, 250, 0.3)',
+    bgColor: 'color-mix(in srgb, var(--text-accent-violet) 10%, transparent)',
+    borderColor: 'color-mix(in srgb, var(--text-accent-violet) 30%, transparent)',
     skills: [
       { name: 'LLM Integration', description: 'API integration, prompt engineering' },
       { name: 'Local Models', description: 'Ollama, LM Studio, GGUF quantization' },
@@ -207,18 +207,18 @@ function SkillCategory({ category, index }) {
                   alignItems: 'flex-start',
                   gap: '1rem',
                   padding: '0.875rem 1rem',
-                  background: 'rgba(255, 255, 255, 0.02)',
+                  background: 'color-mix(in srgb, var(--text-primary) 2%, transparent)',
                   border: '1px solid var(--border-subtle)',
                   borderRadius: '12px',
                   transition: 'all 0.3s ease',
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.background = 'rgba(255, 255, 255, 0.05)'
+                  e.currentTarget.style.background = 'color-mix(in srgb, var(--text-primary) 5%, transparent)'
                   e.currentTarget.style.borderColor = category.borderColor
                   e.currentTarget.style.transform = 'translateX(4px)'
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.background = 'rgba(255, 255, 255, 0.02)'
+                  e.currentTarget.style.background = 'color-mix(in srgb, var(--text-primary) 2%, transparent)'
                   e.currentTarget.style.borderColor = 'var(--border-subtle)'
                   e.currentTarget.style.transform = 'translateX(0)'
                 }}

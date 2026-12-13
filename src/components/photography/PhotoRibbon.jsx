@@ -8,6 +8,8 @@ export default function PhotoRibbon({ photos }) {
   const outerRef = useRef(null)
   const trackRef = useRef(null)
   const cardsRef = useRef([])
+  const countRef = useRef(null)
+  const barRef = useRef(null)
 
   useEffect(() => {
     const outer = outerRef.current
@@ -26,6 +28,11 @@ export default function PhotoRibbon({ photos }) {
       const maxX = Math.max(0, track.scrollWidth - vw)
       const x = -p * maxX
       track.style.transform = `translate3d(${x}px, 0, 0)`
+      if (barRef.current) barRef.current.style.transform = `scaleX(${p})`
+      if (countRef.current) {
+        const idx = Math.min(photos.length, Math.floor(p * photos.length) + 1)
+        countRef.current.textContent = `${String(idx).padStart(2, "0")} / ${String(photos.length).padStart(2, "0")}`
+      }
 
       if (reduced) return
       cardsRef.current.forEach((card) => {
@@ -33,7 +40,9 @@ export default function PhotoRibbon({ photos }) {
         const r = card.getBoundingClientRect()
         const centre = r.left + r.width / 2
         const d = Math.max(-1.5, Math.min(1.5, (centre - vw / 2) / (vw / 2)))
-        card.style.transform = `rotateY(${(-d * 28).toFixed(2)}deg) translateZ(${(-Math.abs(d) * 140).toFixed(1)}px)`
+        const angle = vw < 640 ? 22 : 28
+        const depth = vw < 640 ? 90 : 140
+        card.style.transform = `rotateY(${(-d * angle).toFixed(2)}deg) translateZ(${(-Math.abs(d) * depth).toFixed(1)}px)`
       })
     }
 
@@ -58,6 +67,10 @@ export default function PhotoRibbon({ photos }) {
       style={{ height: `${Math.max(1, photos.length) * 55 + 100}vh` }}
     >
       <div className="photo-ribbon__pin">
+        <div className="photo-ribbon__meta" aria-hidden="true">
+          <span ref={countRef}>01 / 00</span>
+          <span className="photo-ribbon__bar"><i ref={barRef} /></span>
+        </div>
         <div className="photo-ribbon__stage">
           <div ref={trackRef} className="photo-ribbon__track">
             {photos.map((photo, i) => (

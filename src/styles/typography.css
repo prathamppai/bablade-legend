@@ -129,27 +129,15 @@ p {
 /* ===== Gradient Text ===== */
 
 .gradient-text {
-  background: var(--gradient-text);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  color: transparent;
+  color: var(--text-primary);
 }
 
 .gradient-text-blue {
-  background: var(--bg-secondary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  color: transparent;
+  color: var(--electric-blue);
 }
 
 .gradient-text-violet {
-  background: var(--bg-secondary);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  color: transparent;
+  color: var(--text-accent-violet);
 }
 
 /* ===== Font Weights ===== */

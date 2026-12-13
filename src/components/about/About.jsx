@@ -85,7 +85,7 @@ export default function About() {
                 onMouseEnter={(e) => {
                   e.currentTarget.style.borderColor = 'var(--border-accent)'
                   e.currentTarget.style.transform = 'translateY(-4px)'
-                  e.currentTarget.style.boxShadow = '0 16px 48px rgba(0, 0, 0, 0.4), 0 0 40px rgba(0, 212, 255, 0.1)'
+                  e.currentTarget.style.boxShadow = '0 16px 48px rgba(0, 0, 0, 0.4), 0 0 40px color-mix(in srgb, var(--electric-blue) 10%, transparent)'
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.borderColor = 'var(--border-subtle)'
@@ -103,7 +103,7 @@ export default function About() {
                     height: '56px',
                     borderRadius: '16px',
                     background: 'var(--bg-secondary)',
-                    border: '1px solid rgba(139, 92, 246, 0.3)',
+                    border: '1px solid color-mix(in srgb, var(--soft-purple) 30%, transparent)',
                     color: 'var(--electric-blue)',
                     marginBottom: '1.25rem',
                   }}

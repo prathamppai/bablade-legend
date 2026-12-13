@@ -52,10 +52,6 @@ export default function Footer() {
             }}
           >
             <span style={{
-              background: 'var(--bg-secondary)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent',
-              backgroundClip: 'text',
             }}>
               BABLADÉ
             </span>
@@ -111,21 +107,21 @@ export default function Footer() {
                 width: '44px',
                 height: '44px',
                 borderRadius: '50%',
-                background: 'rgba(255, 255, 255, 0.03)',
+                background: 'color-mix(in srgb, var(--text-primary) 3%, transparent)',
                 border: '1px solid var(--border-subtle)',
                 color: 'var(--text-tertiary)',
                 transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
                 touchAction: 'manipulation',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.background = 'rgba(139, 92, 246, 0.15)'
-                e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.4)'
+                e.currentTarget.style.background = 'color-mix(in srgb, var(--soft-purple) 15%, transparent)'
+                e.currentTarget.style.borderColor = 'color-mix(in srgb, var(--soft-purple) 40%, transparent)'
                 e.currentTarget.style.color = 'var(--electric-blue)'
                 e.currentTarget.style.transform = 'translateY(-3px)'
-                e.currentTarget.style.boxShadow = '0 8px 24px rgba(139, 92, 246, 0.2)'
+                e.currentTarget.style.boxShadow = '0 8px 24px color-mix(in srgb, var(--soft-purple) 20%, transparent)'
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
+                e.currentTarget.style.background = 'color-mix(in srgb, var(--text-primary) 3%, transparent)'
                 e.currentTarget.style.borderColor = 'var(--border-subtle)'
                 e.currentTarget.style.color = 'var(--text-tertiary)'
                 e.currentTarget.style.transform = 'translateY(0)'

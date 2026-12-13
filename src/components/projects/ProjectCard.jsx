@@ -64,7 +64,7 @@ const ProjectCard = forwardRef(function ProjectCard({
         onMouseEnter={(e) => {
           e.currentTarget.style.borderColor = 'var(--border-accent)'
           e.currentTarget.style.transform = 'translateY(-6px)'
-          e.currentTarget.style.boxShadow = '0 24px 64px rgba(0, 0, 0, 0.5), 0 0 40px rgba(0, 212, 255, 0.12)'
+          e.currentTarget.style.boxShadow = '0 24px 64px rgba(0, 0, 0, 0.5), 0 0 40px color-mix(in srgb, var(--electric-blue) 12%, transparent)'
         }}
         onMouseLeave={(e) => {
           e.currentTarget.style.borderColor = 'var(--border-subtle)'
@@ -192,8 +192,8 @@ const ProjectCard = forwardRef(function ProjectCard({
                     textTransform: 'uppercase',
                     padding: '0.25rem 0.625rem',
                     borderRadius: '9999px',
-                    background: 'rgba(139, 92, 246, 0.15)',
-                    border: '1px solid rgba(139, 92, 246, 0.3)',
+                    background: 'color-mix(in srgb, var(--soft-purple) 15%, transparent)',
+                    border: '1px solid color-mix(in srgb, var(--soft-purple) 30%, transparent)',
                     color: 'var(--text-accent-violet)',
                   }}
                 >
@@ -211,7 +211,7 @@ const ProjectCard = forwardRef(function ProjectCard({
                     textTransform: 'uppercase',
                     padding: '0.25rem 0.625rem',
                     borderRadius: '9999px',
-                    background: 'rgba(255, 255, 255, 0.05)',
+                    background: 'color-mix(in srgb, var(--text-primary) 5%, transparent)',
                     border: '1px solid var(--border-subtle)',
                     color: 'var(--text-tertiary)',
                   }}
@@ -232,7 +232,7 @@ const ProjectCard = forwardRef(function ProjectCard({
             justifyContent: 'space-between',
             padding: '1rem 1.5rem 1.5rem',
             borderTop: '1px solid var(--border-subtle)',
-            background: 'rgba(255, 255, 255, 0.02)',
+            background: 'color-mix(in srgb, var(--text-primary) 2%, transparent)',
           }}
         >
           <div className="repo-links" style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
@@ -252,18 +252,18 @@ const ProjectCard = forwardRef(function ProjectCard({
                   fontSize: '0.8125rem',
                   fontWeight: 500,
                   color: 'var(--electric-blue)',
-                  background: 'rgba(0, 212, 255, 0.1)',
-                  border: '1px solid rgba(0, 212, 255, 0.3)',
+                  background: 'color-mix(in srgb, var(--electric-blue) 10%, transparent)',
+                  border: '1px solid color-mix(in srgb, var(--electric-blue) 30%, transparent)',
                   borderRadius: '8px',
                   textDecoration: 'none',
                   transition: 'all 0.2s ease',
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.background = 'rgba(0, 212, 255, 0.2)'
+                  e.currentTarget.style.background = 'color-mix(in srgb, var(--electric-blue) 20%, transparent)'
                   e.currentTarget.style.transform = 'translateY(-1px)'
                 }}
                 onMouseLeave={(e) => {
-                  e.currentTarget.style.background = 'rgba(0, 212, 255, 0.1)'
+                  e.currentTarget.style.background = 'color-mix(in srgb, var(--electric-blue) 10%, transparent)'
                   e.currentTarget.style.transform = 'translateY(0)'
                 }}
               >
@@ -286,7 +286,7 @@ const ProjectCard = forwardRef(function ProjectCard({
                 fontSize: '0.8125rem',
                 fontWeight: 500,
                 color: 'var(--text-secondary)',
-                background: 'rgba(255, 255, 255, 0.03)',
+                background: 'color-mix(in srgb, var(--text-primary) 3%, transparent)',
                 border: '1px solid var(--border-subtle)',
                 borderRadius: '8px',
                 textDecoration: 'none',
@@ -294,14 +294,14 @@ const ProjectCard = forwardRef(function ProjectCard({
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.color = 'var(--text-primary)'
-                e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.5)'
-                e.currentTarget.style.background = 'rgba(139, 92, 246, 0.1)'
+                e.currentTarget.style.borderColor = 'color-mix(in srgb, var(--soft-purple) 50%, transparent)'
+                e.currentTarget.style.background = 'color-mix(in srgb, var(--soft-purple) 10%, transparent)'
                 e.currentTarget.style.transform = 'translateY(-1px)'
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.color = 'var(--text-secondary)'
                 e.currentTarget.style.borderColor = 'var(--border-subtle)'
-                e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
+                e.currentTarget.style.background = 'color-mix(in srgb, var(--text-primary) 3%, transparent)'
                 e.currentTarget.style.transform = 'translateY(0)'
               }}
             >
