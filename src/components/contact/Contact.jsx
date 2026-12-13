@@ -3,7 +3,7 @@ import { Section } from '../../components/ui/Section'
 import { GitHubIcon, LinkedInIcon, YouTubeIcon, InstagramIcon, DuolingoIcon, SparklesIcon, ArrowRightIcon } from '../../components/icons'
 
 const SOCIAL_LINKS = [
-  { id: 'github', label: 'GitHub', href: 'https://github.com/prathamppai', icon: GitHubIcon, color: '#00d4ff' },
+  { id: 'github', label: 'GitHub', href: 'https://github.com/prathamppai', icon: GitHubIcon, color: 'var(--electric-blue)' },
   { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/in/prathamppai', icon: LinkedInIcon, color: '#0a66c2' },
   { id: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@Bablade_Legend', icon: YouTubeIcon, color: '#ff0000' },
   { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/bablade_legend', icon: InstagramIcon, color: '#e4405f' },
@@ -53,12 +53,12 @@ export default function Contact() {
                 width: '64px',
                 height: '64px',
                 borderRadius: '50%',
-                background: 'linear-gradient(135deg, rgba(74, 0, 224, 0.2), rgba(139, 92, 246, 0.2))',
+                background: 'var(--bg-secondary)',
                 border: '1px solid rgba(139, 92, 246, 0.3)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#00d4ff',
+                color: 'var(--electric-blue)',
               }}
             >
               <SparklesIcon size={28} />
@@ -72,7 +72,7 @@ export default function Contact() {
                 fontWeight: 400,
                 lineHeight: 1.3,
                 letterSpacing: '-0.02em',
-                color: 'white',
+                color: 'var(--text-primary)',
                 margin: '0',
                 maxWidth: '700px',
                 marginLeft: 'auto',
@@ -92,7 +92,7 @@ export default function Contact() {
               width: '100%',
               maxWidth: '200px',
               height: '2px',
-              background: 'linear-gradient(90deg, transparent, #00d4ff, #8b5cf6, transparent)',
+              background: 'transparent',
               borderRadius: '9999px',
               margin: '0 auto',
             }}
@@ -137,7 +137,7 @@ export default function Contact() {
                 onMouseEnter={(e) => {
                   e.currentTarget.style.background = social.color
                   e.currentTarget.style.borderColor = social.color
-                  e.currentTarget.style.color = '#0a0a14'
+                  e.currentTarget.style.color = 'var(--bg-primary)'
                   e.currentTarget.style.transform = 'translateY(-4px) scale(1.05)'
                   e.currentTarget.style.boxShadow = `0 16px 48px ${social.color}40`
                 }}
@@ -168,7 +168,7 @@ export default function Contact() {
                     fontFamily: 'var(--font-body)',
                     fontSize: '0.8125rem',
                     fontWeight: 500,
-                    color: 'white',
+                    color: 'var(--text-primary)',
                     background: 'var(--bg-card)',
                     border: '1px solid var(--border-default)',
                     borderRadius: '8px',
@@ -209,8 +209,8 @@ export default function Contact() {
               fontWeight: 600,
               letterSpacing: '0.04em',
               textTransform: 'uppercase',
-              color: '#0a0a14',
-              background: 'linear-gradient(135deg, #00d4ff 0%, #8b5cf6 100%)',
+              color: 'var(--bg-primary)',
+              background: 'var(--bg-secondary)',
               border: 'none',
               borderRadius: '9999px',
               textDecoration: 'none',
@@ -240,7 +240,7 @@ export default function Contact() {
               fontSize: '0.75rem',
               letterSpacing: '0.08em',
               textTransform: 'uppercase',
-              color: '#6a6a7e',
+              color: 'var(--text-muted)',
               margin: 0,
             }}
           >

@@ -1,0 +1,127 @@
+/* ========================================
+   BABLADÉ LEGEND — Solid Colour Themes
+   Palettes taken from the purple & maroon swatches.
+   No gradients: every surface is a flat colour.
+   ======================================== */
+
+/* Dark theme — maroon palette */
+:root,
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --palette-1: #4d0a35;
+  --palette-2: #7a1653;
+  --palette-3: #b01f72;
+  --palette-4: #e92a8a;
+
+  --electric-blue: #e92a8a;
+  --electric-blue-dim: rgba(233, 42, 138, 0.18);
+  --deep-violet: #7a1653;
+  --soft-purple: #b01f72;
+  --soft-purple-dim: rgba(176, 31, 114, 0.18);
+  --pure-white: #ffffff;
+  --subtle-charcoal: #4d0a35;
+  --charcoal-light: #5e0e41;
+
+  --bg-primary: #4d0a35;
+  --bg-secondary: #3a0829;
+  --bg-tertiary: #5e0e41;
+  --bg-card: #3a0829;
+  --bg-elevated: #5e0e41;
+  --bg-glass: #5e0e41;
+  --bg-glass-strong: #7a1653;
+
+  --text-primary: #ffffff;
+  --text-secondary: #ffafbf;
+  --text-tertiary: #d98db8;
+  --text-muted: #b07aa0;
+  --text-accent: #e92a8a;
+  --text-accent-violet: #ffafbf;
+
+  --border-subtle: rgba(255, 175, 191, 0.2);
+  --border-default: rgba(255, 175, 191, 0.35);
+  --border-accent: rgba(233, 42, 138, 0.6);
+  --border-strong: #e92a8a;
+
+  --gradient-primary: #7a1653;
+  --gradient-hero: #4d0a35;
+  --gradient-card: #3a0829;
+  --gradient-border: #b01f72;
+  --gradient-text: #ffffff;
+  --gradient-button: #b01f72;
+  --gradient-button-hover: #e92a8a;
+
+  --shadow-glow-blue: none;
+  --shadow-glow-violet: none;
+  --shadow-glow-strong: none;
+
+  --theme-bg-transition: #4d0a35;
+}
+
+/* Light theme — purple palette */
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --electric-blue: #8b3a6f;
+  --electric-blue-dim: rgba(139, 58, 111, 0.15);
+  --deep-violet: #8b3a6f;
+  --soft-purple: #9a5c8e;
+  --soft-purple-dim: rgba(154, 92, 142, 0.18);
+  --pure-white: #ffffff;
+  --subtle-charcoal: #ffafbf;
+  --charcoal-light: #ffafbf;
+
+  --bg-primary: #ffafbf;
+  --bg-secondary: #d98db8;
+  --bg-tertiary: #d98db8;
+  --bg-card: #d98db8;
+  --bg-elevated: #d98db8;
+  --bg-glass: #d98db8;
+  --bg-glass-strong: #9a5c8e;
+
+  --text-primary: #4d0a35;
+  --text-secondary: #5e0e41;
+  --text-tertiary: #7a1653;
+  --text-muted: #8b3a6f;
+  --text-accent: #8b3a6f;
+  --text-accent-violet: #8b3a6f;
+
+  --border-subtle: rgba(77, 10, 53, 0.2);
+  --border-default: rgba(77, 10, 53, 0.35);
+  --border-accent: rgba(139, 58, 111, 0.5);
+  --border-strong: #8b3a6f;
+
+  --gradient-primary: #9a5c8e;
+  --gradient-hero: #ffafbf;
+  --gradient-card: #d98db8;
+  --gradient-border: #8b3a6f;
+  --gradient-text: #4d0a35;
+  --gradient-button: #8b3a6f;
+  --gradient-button-hover: #4d0a35;
+
+  --shadow-xs: 0 1px 3px rgba(77, 10, 53, 0.15);
+  --shadow-sm: 0 4px 12px rgba(77, 10, 53, 0.15);
+  --shadow-md: 0 8px 32px rgba(77, 10, 53, 0.2);
+  --shadow-lg: 0 16px 64px rgba(77, 10, 53, 0.25);
+  --shadow-xl: 0 24px 96px rgba(77, 10, 53, 0.3);
+  --shadow-glow-blue: none;
+  --shadow-glow-violet: none;
+  --shadow-glow-strong: none;
+
+  --theme-bg-transition: #ffafbf;
+}
+
+html,
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Solid-colour utilities for theme-aware sections */
+.solid-section {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+.solid-section--alt {
+  background: var(--bg-secondary);
+}

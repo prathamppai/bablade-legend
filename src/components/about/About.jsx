@@ -102,9 +102,9 @@ export default function About() {
                     width: '56px',
                     height: '56px',
                     borderRadius: '16px',
-                    background: 'linear-gradient(135deg, rgba(74, 0, 224, 0.2), rgba(139, 92, 246, 0.2))',
+                    background: 'var(--bg-secondary)',
                     border: '1px solid rgba(139, 92, 246, 0.3)',
-                    color: '#00d4ff',
+                    color: 'var(--electric-blue)',
                     marginBottom: '1.25rem',
                   }}
                 >
@@ -116,7 +116,7 @@ export default function About() {
                     fontFamily: 'var(--font-display)',
                     fontSize: '1.25rem',
                     fontWeight: 600,
-                    color: 'white',
+                    color: 'var(--text-primary)',
                     margin: '0 0 0.75rem',
                     letterSpacing: '-0.02em',
                   }}
@@ -129,7 +129,7 @@ export default function About() {
                     fontFamily: 'var(--font-body)',
                     fontSize: '0.9375rem',
                     lineHeight: 1.6,
-                    color: '#b8b8d0',
+                    color: 'var(--text-secondary)',
                     margin: 0,
                   }}
                 >

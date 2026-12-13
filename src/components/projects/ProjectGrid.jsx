@@ -49,7 +49,7 @@ export default function ProjectGrid({ repos, featuredCount = 6 }) {
               fontWeight: 600,
               letterSpacing: '0.04em',
               textTransform: 'uppercase',
-              color: '#00d4ff',
+              color: 'var(--electric-blue)',
               background: 'rgba(0, 212, 255, 0.1)',
               border: '1px solid rgba(0, 212, 255, 0.3)',
               borderRadius: '9999px',
@@ -77,7 +77,7 @@ export default function ProjectGrid({ repos, featuredCount = 6 }) {
               marginTop: '1rem',
               fontFamily: 'var(--font-mono)',
               fontSize: '0.75rem',
-              color: '#8a8a9e',
+              color: 'var(--text-tertiary)',
               textTransform: 'uppercase',
               letterSpacing: '0.08em',
             }}

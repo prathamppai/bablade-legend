@@ -31,9 +31,9 @@ export default function Hero() {
           inset: 0,
           zIndex: 1,
           background: `
-            radial-gradient(ellipse 80% 50% at 20% 20%, rgba(74, 0, 224, 0.15) 0%, transparent 60%),
-            radial-gradient(ellipse 60% 40% at 80% 80%, rgba(0, 212, 255, 0.08) 0%, transparent 50%),
-            radial-gradient(ellipse 100% 100% at 50% 100%, rgba(139, 92, 246, 0.1) 0%, transparent 40%)
+            transparent,
+            transparent,
+            transparent
           `,
           pointerEvents: 'none',
         }}
@@ -47,8 +47,8 @@ export default function Hero() {
           inset: 0,
           zIndex: 2,
           backgroundImage: `
-            linear-gradient(rgba(139, 92, 246, 0.03) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(139, 92, 246, 0.03) 1px, transparent 1px)
+            transparent,
+            transparent
           `,
           backgroundSize: '60px 60px',
           pointerEvents: 'none',

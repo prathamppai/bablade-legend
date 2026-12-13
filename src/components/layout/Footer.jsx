@@ -44,7 +44,7 @@ export default function Footer() {
               alignItems: 'center',
               gap: '0.5rem',
               textDecoration: 'none',
-              color: 'white',
+              color: 'var(--text-primary)',
               fontFamily: 'var(--font-display)',
               fontSize: 'clamp(1.25rem, 3vw, 1.75rem)',
               fontWeight: 700,
@@ -52,7 +52,7 @@ export default function Footer() {
             }}
           >
             <span style={{
-              background: 'linear-gradient(135deg, #4a00e0 0%, #8b5cf6 50%, #00d4ff 100%)',
+              background: 'var(--bg-secondary)',
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent',
               backgroundClip: 'text',
@@ -62,7 +62,7 @@ export default function Footer() {
             <span style={{
               fontSize: 'clamp(0.75rem, 1.5vw, 0.875rem)',
               fontWeight: 500,
-              color: '#00d4ff',
+              color: 'var(--electric-blue)',
               letterSpacing: '0.1em',
               textTransform: 'uppercase',
             }}>
@@ -120,7 +120,7 @@ export default function Footer() {
               onMouseEnter={(e) => {
                 e.currentTarget.style.background = 'rgba(139, 92, 246, 0.15)'
                 e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.4)'
-                e.currentTarget.style.color = '#00d4ff'
+                e.currentTarget.style.color = 'var(--electric-blue)'
                 e.currentTarget.style.transform = 'translateY(-3px)'
                 e.currentTarget.style.boxShadow = '0 8px 24px rgba(139, 92, 246, 0.2)'
               }}

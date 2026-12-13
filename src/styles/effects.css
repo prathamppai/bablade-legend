@@ -1,0 +1,136 @@
+/* ========================================
+   Liquid cursor
+   ======================================== */
+.liquid-cursor {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9500;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.liquid-cursor.is-active { opacity: 1; }
+.liquid-cursor__group {
+  position: absolute;
+  inset: 0;
+  filter: url(#liquid-goo);
+}
+.liquid-cursor__blob {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--electric-blue);
+  will-change: transform;
+  transition: width 0.25s ease, height 0.25s ease;
+}
+.liquid-cursor__blob--main {
+  width: 14px;
+  height: 14px;
+}
+.liquid-cursor.is-hovering .liquid-cursor__blob { width: 44px; height: 44px; }
+.liquid-cursor.is-hovering .liquid-cursor__blob--main { width: 22px; height: 22px; }
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .liquid-cursor { display: none; }
+}
+
+/* ========================================
+   Theme toggle (top-right)
+   ======================================== */
+.theme-toggle {
+  position: fixed;
+  top: 0.75rem;
+  right: 1rem;
+  z-index: 1100;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.5rem 0.375rem 0.625rem;
+  border: 1px solid var(--border-default);
+  border-radius: 9999px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.theme-toggle__track {
+  position: relative;
+  width: 40px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--bg-secondary);
+}
+.theme-toggle__knob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--text-primary);
+  transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.theme-toggle__knob[data-theme-state='light'] { transform: translateX(20px); }
+.theme-toggle:focus-visible { outline: 2px solid var(--electric-blue); outline-offset: 3px; }
+
+/* ========================================
+   3D photo ribbon
+   ======================================== */
+.photo-ribbon { position: relative; }
+.photo-ribbon__pin {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+.photo-ribbon__stage {
+  width: 100%;
+  perspective: 1200px;
+  perspective-origin: 50% 50%;
+}
+.photo-ribbon__track {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  padding: 0 10vw;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.photo-ribbon__card {
+  position: relative;
+  flex: 0 0 auto;
+  height: min(62vh, 560px);
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-secondary);
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+.photo-ribbon__card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+.photo-ribbon__card figcaption {
+  position: absolute;
+  left: 0.75rem;
+  bottom: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-primary);
+  letter-spacing: 0.08em;
+}
+@media (max-width: 640px) {
+  .photo-ribbon__card { height: 52vh; }
+}

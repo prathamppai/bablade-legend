@@ -8,7 +8,7 @@ const SOCIAL_LINKS = [
     label: 'GitHub',
     href: 'https://github.com/prathamppai',
     icon: GitHubIcon,
-    color: '#00d4ff',
+    color: 'var(--electric-blue)',
     bgColor: 'rgba(0, 212, 255, 0.1)',
     borderColor: 'rgba(0, 212, 255, 0.3)',
     description: 'Code, repositories & contributions',
@@ -88,7 +88,7 @@ function SocialCard({ link, index }) {
           e.currentTarget.style.borderColor = link.color
           e.currentTarget.style.transform = 'translateX(8px)'
           e.currentTarget.style.boxShadow = `0 16px 48px rgba(0, 0, 0, 0.4), 0 0 40px ${link.color}20`
-          e.currentTarget.style.background = 'linear-gradient(145deg, rgba(26, 26, 46, 0.95) 0%, rgba(18, 18, 32, 0.95) 100%)'
+          e.currentTarget.style.background = 'var(--bg-secondary)'
         }}
         onMouseLeave={(e) => {
           e.currentTarget.style.borderColor = link.borderColor
@@ -144,14 +144,14 @@ function SocialCard({ link, index }) {
                 fontFamily: 'var(--font-display)',
                 fontSize: '1rem',
                 fontWeight: 600,
-                color: 'white',
+                color: 'var(--text-primary)',
                 margin: 0,
                 letterSpacing: '-0.02em',
               }}
             >
               {link.label}
             </h3>
-            <ExternalLinkIcon size={14} style={{ color: '#8a8a9e', opacity: 0, transition: 'opacity 0.2s ease' }} />
+            <ExternalLinkIcon size={14} style={{ color: 'var(--text-tertiary)', opacity: 0, transition: 'opacity 0.2s ease' }} />
           </div>
           <span
             className="social-username"
@@ -171,7 +171,7 @@ function SocialCard({ link, index }) {
               fontFamily: 'var(--font-body)',
               fontSize: '0.8125rem',
               lineHeight: 1.5,
-              color: '#8a8a9e',
+              color: 'var(--text-tertiary)',
               margin: 0,
             }}
           >
@@ -252,12 +252,12 @@ export default function SocialLinks() {
                 width: '56px',
                 height: '56px',
                 borderRadius: '50%',
-                background: 'linear-gradient(135deg, rgba(74, 0, 224, 0.2), rgba(139, 92, 246, 0.2))',
+                background: 'var(--bg-secondary)',
                 border: '1px solid rgba(139, 92, 246, 0.3)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                color: '#00d4ff',
+                color: 'var(--electric-blue)',
                 margin: '0 auto 1.5rem',
               }}
             >
@@ -268,7 +268,7 @@ export default function SocialLinks() {
                 fontFamily: 'var(--font-display)',
                 fontSize: '1.5rem',
                 fontWeight: 600,
-                color: 'white',
+                color: 'var(--text-primary)',
                 margin: '0 0 0.75rem',
               }}
             >
@@ -279,7 +279,7 @@ export default function SocialLinks() {
                 fontFamily: 'var(--font-body)',
                 fontSize: '1rem',
                 lineHeight: 1.6,
-                color: '#b8b8d0',
+                color: 'var(--text-secondary)',
                 margin: 0,
                 maxWidth: '400px',
                 marginLeft: 'auto',
