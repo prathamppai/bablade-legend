@@ -21,11 +21,11 @@ export default function PlaceholderImage({
   const Icon = icons[type] || icons.default
 
   const gradients = [
-    'linear-gradient(135deg, rgba(74, 0, 224, 0.3) 0%, rgba(139, 92, 246, 0.15) 100%)',
-    'linear-gradient(135deg, rgba(0, 212, 255, 0.2) 0%, rgba(74, 0, 224, 0.2) 100%)',
-    'linear-gradient(135deg, rgba(139, 92, 246, 0.25) 0%, rgba(167, 139, 250, 0.1) 100%)',
-    'linear-gradient(135deg, rgba(251, 191, 36, 0.15) 0%, rgba(239, 68, 68, 0.1) 100%)',
-    'linear-gradient(135deg, rgba(167, 139, 250, 0.2) 0%, rgba(0, 212, 255, 0.15) 100%)',
+    'var(--bg-secondary)',
+    'var(--bg-secondary)',
+    'var(--bg-secondary)',
+    'var(--bg-secondary)',
+    'var(--bg-secondary)',
   ]
 
   const gradient = gradients[index % gradients.length]
@@ -104,7 +104,7 @@ export default function PlaceholderImage({
           left: 0,
           right: 0,
           height: '3px',
-          background: 'linear-gradient(90deg, transparent, #00d4ff, #8b5cf6, transparent)',
+          background: 'transparent',
           backgroundSize: '200% 100%',
           animation: 'shimmer 3s ease-in-out infinite',
           opacity: 0.5,

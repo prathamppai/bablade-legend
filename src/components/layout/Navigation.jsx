@@ -57,7 +57,7 @@ export default function Navigation() {
           left: 0,
           right: 0,
           zIndex: 1000,
-          padding: '0.75rem 1rem',
+          padding: '0.75rem 9.5rem 0.75rem 1rem',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'space-between',
@@ -80,7 +80,7 @@ export default function Navigation() {
             alignItems: 'center',
             gap: '0.5rem',
             textDecoration: 'none',
-            color: 'white',
+            color: 'var(--text-primary)',
             fontFamily: 'var(--font-display)',
             fontSize: 'clamp(1.125rem, 2.5vw, 1.5rem)',
             fontWeight: 700,
@@ -89,7 +89,7 @@ export default function Navigation() {
           aria-label="Babladé Legend - Home"
         >
           <span style={{
-            background: 'linear-gradient(135deg, #4a00e0 0%, #8b5cf6 50%, #00d4ff 100%)',
+            background: 'var(--bg-secondary)',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
             backgroundClip: 'text',
@@ -99,7 +99,7 @@ export default function Navigation() {
           <span style={{
             fontSize: 'clamp(0.625rem, 1.2vw, 0.75rem)',
             fontWeight: 500,
-            color: '#00d4ff',
+            color: 'var(--electric-blue)',
             letterSpacing: '0.1em',
             textTransform: 'uppercase',
           }}>
@@ -127,7 +127,7 @@ export default function Navigation() {
                 role="menuitem"
                 className="nav-link"
                 style={{
-                  color: '#b8b8d0',
+                  color: 'var(--text-secondary)',
                   textDecoration: 'none',
                   fontSize: 'clamp(0.75rem, 1.5vw, 0.875rem)',
                   fontWeight: 500,
@@ -137,8 +137,8 @@ export default function Navigation() {
                   padding: '0.375rem 0',
                   transition: 'color 0.2s ease',
                 }}
-                onMouseEnter={(e) => e.target.style.color = '#ffffff'}
-                onMouseLeave={(e) => e.target.style.color = '#b8b8d0'}
+                onMouseEnter={(e) => e.target.style.color = 'var(--text-primary)'}
+                onMouseLeave={(e) => e.target.style.color = 'var(--text-secondary)'}
               >
                 {link.label}
                 <span
@@ -148,7 +148,7 @@ export default function Navigation() {
                     left: 0,
                     width: '100%',
                     height: '2px',
-                    background: 'linear-gradient(135deg, #4a00e0, #00d4ff)',
+                    background: 'var(--bg-secondary)',
                     transform: 'scaleX(0)',
                     transformOrigin: 'right',
                     transition: 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
@@ -187,19 +187,19 @@ export default function Navigation() {
                 borderRadius: '50%',
                 background: 'rgba(255, 255, 255, 0.03)',
                 border: '1px solid rgba(139, 92, 246, 0.2)',
-                color: '#b8b8d0',
+                color: 'var(--text-secondary)',
                 transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.background = 'rgba(139, 92, 246, 0.2)'
                 e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.5)'
-                e.currentTarget.style.color = '#00d4ff'
+                e.currentTarget.style.color = 'var(--electric-blue)'
                 e.currentTarget.style.transform = 'translateY(-2px)'
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
                 e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.2)'
-                e.currentTarget.style.color = '#b8b8d0'
+                e.currentTarget.style.color = 'var(--text-secondary)'
                 e.currentTarget.style.transform = 'translateY(0)'
               }}
             >
@@ -223,7 +223,7 @@ export default function Navigation() {
             height: '44px',
             border: 'none',
             background: 'transparent',
-            color: 'white',
+            color: 'var(--text-primary)',
             cursor: 'pointer',
             touchAction: 'manipulation',
           }}
@@ -258,7 +258,7 @@ export default function Navigation() {
             opacity: 0.8;
           }
           .nav-link:hover {
-            color: #ffffff !important;
+            color: var(--text-primary) !important;
           }
           .nav-link:hover span {
             transform: scaleX(1) !important;
@@ -297,7 +297,7 @@ export default function Navigation() {
               alignItems: 'center',
               gap: '0.5rem',
               textDecoration: 'none',
-              color: 'white',
+              color: 'var(--text-primary)',
               fontFamily: 'var(--font-display)',
               fontSize: 'clamp(1.125rem, 2.5vw, 1.5rem)',
               fontWeight: 700,
@@ -306,7 +306,7 @@ export default function Navigation() {
             onClick={closeMenu}
           >
             <span style={{
-              background: 'linear-gradient(135deg, #4a00e0 0%, #8b5cf6 50%, #00d4ff 100%)',
+              background: 'var(--bg-secondary)',
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent',
               backgroundClip: 'text',
@@ -316,7 +316,7 @@ export default function Navigation() {
             <span style={{
               fontSize: 'clamp(0.625rem, 1.2vw, 0.75rem)',
               fontWeight: 500,
-              color: '#00d4ff',
+              color: 'var(--electric-blue)',
               letterSpacing: '0.1em',
               textTransform: 'uppercase',
             }}>
@@ -334,7 +334,7 @@ export default function Navigation() {
               height: '44px',
               border: 'none',
               background: 'transparent',
-              color: 'white',
+              color: 'var(--text-primary)',
               cursor: 'pointer',
               touchAction: 'manipulation',
             }}
@@ -375,7 +375,7 @@ export default function Navigation() {
                   style={{
                     display: 'block',
                     padding: '0.875rem 1.25rem',
-                    color: '#b8b8d0',
+                    color: 'var(--text-secondary)',
                     textDecoration: 'none',
                     fontSize: '1rem',
                     fontWeight: 500,
@@ -388,12 +388,12 @@ export default function Navigation() {
                     touchAction: 'manipulation',
                   }}
                   onMouseEnter={(e) => {
-                    e.target.style.color = '#ffffff'
+                    e.target.style.color = 'var(--text-primary)'
                     e.target.style.background = 'rgba(139, 92, 246, 0.1)'
                     e.target.style.borderColor = 'rgba(139, 92, 246, 0.3)'
                   }}
                   onMouseLeave={(e) => {
-                    e.target.style.color = '#b8b8d0'
+                    e.target.style.color = 'var(--text-secondary)'
                     e.target.style.background = 'rgba(255, 255, 255, 0.02)'
                     e.target.style.borderColor = 'transparent'
                   }}
@@ -436,20 +436,20 @@ export default function Navigation() {
                   borderRadius: '50%',
                   background: 'rgba(255, 255, 255, 0.03)',
                   border: '1px solid rgba(139, 92, 246, 0.2)',
-                  color: '#b8b8d0',
+                  color: 'var(--text-secondary)',
                   transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
                   touchAction: 'manipulation',
                 }}
                 onMouseEnter={(e) => {
                   e.currentTarget.style.background = 'rgba(139, 92, 246, 0.2)'
                   e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.5)'
-                  e.currentTarget.style.color = '#00d4ff'
+                  e.currentTarget.style.color = 'var(--electric-blue)'
                   e.currentTarget.style.transform = 'translateY(-2px)'
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
                   e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.2)'
-                  e.currentTarget.style.color = '#b8b8d0'
+                  e.currentTarget.style.color = 'var(--text-secondary)'
                   e.currentTarget.style.transform = 'translateY(0)'
                 }}
               >

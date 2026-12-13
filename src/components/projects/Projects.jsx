@@ -77,10 +77,10 @@ export default function Projects() {
             >
               <SparklesIcon size={28} />
             </div>
-            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 600, margin: '0 0 0.75rem', color: 'white' }}>
+            <h3 style={{ fontFamily: 'var(--font-display)', fontSize: '1.5rem', fontWeight: 600, margin: '0 0 0.75rem', color: 'var(--text-primary)' }}>
               Unable to Load Projects
             </h3>
-            <p style={{ fontSize: '1rem', lineHeight: 1.6, margin: '0 0 1.5rem', color: '#b8b8d0', maxWidth: '400px', marginLeft: 'auto', marginRight: 'auto' }}>
+            <p style={{ fontSize: '1rem', lineHeight: 1.6, margin: '0 0 1.5rem', color: 'var(--text-secondary)', maxWidth: '400px', marginLeft: 'auto', marginRight: 'auto' }}>
               {error}
             </p>
             <button
@@ -161,7 +161,7 @@ export default function Projects() {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#00d4ff',
+                  color: 'var(--electric-blue)',
                   flexShrink: 0,
                 }}
               >
@@ -174,7 +174,7 @@ export default function Projects() {
                     fontFamily: 'var(--font-display)',
                     fontSize: 'clamp(1.5rem, 3vw, 1.75rem)',
                     fontWeight: 700,
-                    color: 'white',
+                    color: 'var(--text-primary)',
                     lineHeight: 1,
                   }}
                 >
@@ -185,7 +185,7 @@ export default function Projects() {
                     display: 'block',
                     fontFamily: 'var(--font-mono)',
                     fontSize: '0.6875rem',
-                    color: '#8a8a9e',
+                    color: 'var(--text-tertiary)',
                     textTransform: 'uppercase',
                     letterSpacing: '0.08em',
                   }}
@@ -208,7 +208,7 @@ export default function Projects() {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  color: '#8b5cf6',
+                  color: 'var(--soft-purple)',
                   flexShrink: 0,
                 }}
               >
@@ -221,7 +221,7 @@ export default function Projects() {
                     fontFamily: 'var(--font-display)',
                     fontSize: 'clamp(1.5rem, 3vw, 1.75rem)',
                     fontWeight: 700,
-                    color: 'white',
+                    color: 'var(--text-primary)',
                     lineHeight: 1,
                   }}
                 >
@@ -232,7 +232,7 @@ export default function Projects() {
                     display: 'block',
                     fontFamily: 'var(--font-mono)',
                     fontSize: '0.6875rem',
-                    color: '#8a8a9e',
+                    color: 'var(--text-tertiary)',
                     textTransform: 'uppercase',
                     letterSpacing: '0.08em',
                   }}
@@ -268,7 +268,7 @@ export default function Projects() {
                     fontFamily: 'var(--font-display)',
                     fontSize: 'clamp(1.5rem, 3vw, 1.75rem)',
                     fontWeight: 700,
-                    color: 'white',
+                    color: 'var(--text-primary)',
                     lineHeight: 1,
                   }}
                 >
@@ -279,7 +279,7 @@ export default function Projects() {
                     display: 'block',
                     fontFamily: 'var(--font-mono)',
                     fontSize: '0.6875rem',
-                    color: '#8a8a9e',
+                    color: 'var(--text-tertiary)',
                     textTransform: 'uppercase',
                     letterSpacing: '0.08em',
                   }}
@@ -318,7 +318,7 @@ export default function Projects() {
                 fontFamily: 'var(--font-body)',
                 fontSize: '0.9375rem',
                 fontWeight: 500,
-                color: '#b8b8d0',
+                color: 'var(--text-secondary)',
                 background: 'rgba(255, 255, 255, 0.03)',
                 border: '1px solid var(--border-subtle)',
                 borderRadius: '9999px',
@@ -326,13 +326,13 @@ export default function Projects() {
                 transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.color = 'white'
+                e.currentTarget.style.color = 'var(--text-primary)'
                 e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.5)'
                 e.currentTarget.style.background = 'rgba(139, 92, 246, 0.1)'
                 e.currentTarget.style.transform = 'translateY(-2px)'
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.color = '#b8b8d0'
+                e.currentTarget.style.color = 'var(--text-secondary)'
                 e.currentTarget.style.borderColor = 'var(--border-subtle)'
                 e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
                 e.currentTarget.style.transform = 'translateY(0)'

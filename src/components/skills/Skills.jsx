@@ -7,7 +7,7 @@ const SKILL_CATEGORIES = [
     id: 'linux',
     label: 'Linux & Operating Systems',
     icon: LinuxIcon,
-    color: '#00d4ff',
+    color: 'var(--electric-blue)',
     bgColor: 'rgba(0, 212, 255, 0.1)',
     borderColor: 'rgba(0, 212, 255, 0.3)',
     skills: [
@@ -23,7 +23,7 @@ const SKILL_CATEGORIES = [
     id: 'development',
     label: 'Programming & Development',
     icon: CodeIcon,
-    color: '#8b5cf6',
+    color: 'var(--soft-purple)',
     bgColor: 'rgba(139, 92, 246, 0.1)',
     borderColor: 'rgba(139, 92, 246, 0.3)',
     skills: [
@@ -39,7 +39,7 @@ const SKILL_CATEGORIES = [
     id: 'ai',
     label: 'Artificial Intelligence',
     icon: BrainIcon,
-    color: '#a78bfa',
+    color: 'var(--text-accent-violet)',
     bgColor: 'rgba(167, 139, 250, 0.1)',
     borderColor: 'rgba(167, 139, 250, 0.3)',
     skills: [
@@ -163,7 +163,7 @@ function SkillCategory({ category, index }) {
                 fontFamily: 'var(--font-display)',
                 fontSize: '1.375rem',
                 fontWeight: 600,
-                color: 'white',
+                color: 'var(--text-primary)',
                 margin: '0 0 0.25rem',
                 letterSpacing: '-0.02em',
               }}
@@ -243,7 +243,7 @@ function SkillCategory({ category, index }) {
                       fontFamily: 'var(--font-body)',
                       fontSize: '0.9375rem',
                       fontWeight: 500,
-                      color: 'white',
+                      color: 'var(--text-primary)',
                       marginBottom: '0.125rem',
                     }}
                   >
@@ -256,7 +256,7 @@ function SkillCategory({ category, index }) {
                       fontFamily: 'var(--font-body)',
                       fontSize: '0.8125rem',
                       lineHeight: 1.5,
-                      color: '#8a8a9e',
+                      color: 'var(--text-tertiary)',
                     }}
                   >
                     {skill.description}

@@ -137,7 +137,7 @@ p {
 }
 
 .gradient-text-blue {
-  background: linear-gradient(135deg, #00d4ff 0%, #0099cc 100%);
+  background: var(--bg-secondary);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -145,7 +145,7 @@ p {
 }
 
 .gradient-text-violet {
-  background: linear-gradient(135deg, #a78bfa 0%, #8b5cf6 100%);
+  background: var(--bg-secondary);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;

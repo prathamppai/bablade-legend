@@ -32,7 +32,7 @@ const ProjectCard = forwardRef(function ProjectCard({
     Markdown: '#083fa1',
   }
 
-  const getLanguageColor = (lang) => languageColors[lang] || '#8b5cf6'
+  const getLanguageColor = (lang) => languageColors[lang] || 'var(--soft-purple)'
 
   const formatDate = (dateString) => {
     const date = new Date(dateString)
@@ -112,7 +112,7 @@ const ProjectCard = forwardRef(function ProjectCard({
               </span>
             )}
           </div>
-          <div className="repo-stats" style={{ display: 'flex', alignItems: 'center', gap: '1rem', color: '#8a8a9e', fontSize: '0.8125rem' }}>
+          <div className="repo-stats" style={{ display: 'flex', alignItems: 'center', gap: '1rem', color: 'var(--text-tertiary)', fontSize: '0.8125rem' }}>
             {repo.stargazers_count > 0 && (
               <span style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
                 <svg width={14} height={14} viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
@@ -141,7 +141,7 @@ const ProjectCard = forwardRef(function ProjectCard({
               fontFamily: 'var(--font-display)',
               fontSize: '1.25rem',
               fontWeight: 600,
-              color: 'white',
+              color: 'var(--text-primary)',
               margin: '0 0 0.75rem',
               letterSpacing: '-0.02em',
             }}
@@ -156,7 +156,7 @@ const ProjectCard = forwardRef(function ProjectCard({
                 fontFamily: 'var(--font-body)',
                 fontSize: '0.9375rem',
                 lineHeight: 1.6,
-                color: '#b8b8d0',
+                color: 'var(--text-secondary)',
                 margin: '0 0 1.5rem',
                 flex: 1,
                 display: '-webkit-box',
@@ -194,7 +194,7 @@ const ProjectCard = forwardRef(function ProjectCard({
                     borderRadius: '9999px',
                     background: 'rgba(139, 92, 246, 0.15)',
                     border: '1px solid rgba(139, 92, 246, 0.3)',
-                    color: '#a78bfa',
+                    color: 'var(--text-accent-violet)',
                   }}
                 >
                   {topic}
@@ -213,7 +213,7 @@ const ProjectCard = forwardRef(function ProjectCard({
                     borderRadius: '9999px',
                     background: 'rgba(255, 255, 255, 0.05)',
                     border: '1px solid var(--border-subtle)',
-                    color: '#8a8a9e',
+                    color: 'var(--text-tertiary)',
                   }}
                 >
                   +{repo.topics.length - 5} more
@@ -251,7 +251,7 @@ const ProjectCard = forwardRef(function ProjectCard({
                   fontFamily: 'var(--font-body)',
                   fontSize: '0.8125rem',
                   fontWeight: 500,
-                  color: '#00d4ff',
+                  color: 'var(--electric-blue)',
                   background: 'rgba(0, 212, 255, 0.1)',
                   border: '1px solid rgba(0, 212, 255, 0.3)',
                   borderRadius: '8px',
@@ -285,7 +285,7 @@ const ProjectCard = forwardRef(function ProjectCard({
                 fontFamily: 'var(--font-body)',
                 fontSize: '0.8125rem',
                 fontWeight: 500,
-                color: '#b8b8d0',
+                color: 'var(--text-secondary)',
                 background: 'rgba(255, 255, 255, 0.03)',
                 border: '1px solid var(--border-subtle)',
                 borderRadius: '8px',
@@ -293,13 +293,13 @@ const ProjectCard = forwardRef(function ProjectCard({
                 transition: 'all 0.2s ease',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.color = 'white'
+                e.currentTarget.style.color = 'var(--text-primary)'
                 e.currentTarget.style.borderColor = 'rgba(139, 92, 246, 0.5)'
                 e.currentTarget.style.background = 'rgba(139, 92, 246, 0.1)'
                 e.currentTarget.style.transform = 'translateY(-1px)'
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.color = '#b8b8d0'
+                e.currentTarget.style.color = 'var(--text-secondary)'
                 e.currentTarget.style.borderColor = 'var(--border-subtle)'
                 e.currentTarget.style.background = 'rgba(255, 255, 255, 0.03)'
                 e.currentTarget.style.transform = 'translateY(0)'
