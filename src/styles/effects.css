@@ -1,18 +1,48 @@
 /* ========================================
-   Liquid cursor
+   Custom cursor (dot + trailing ring)
    ======================================== */
-.liquid-cursor {
+.custom-cursor {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 9500;
 }
-.liquid-cursor__canvas {
-  display: block;
-  filter: url(#liquid-goo);
+.custom-cursor__dot,
+.custom-cursor__ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  border-radius: 50%;
+  mix-blend-mode: difference;
+  will-change: transform;
+}
+.custom-cursor__dot {
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  background: #ffffff;
+}
+.custom-cursor__ring {
+  width: 40px;
+  height: 40px;
+  margin: -20px 0 0 -20px;
+  border: 1.5px solid #ffffff;
+  transition: width 0.25s ease, height 0.25s ease, margin 0.25s ease, background-color 0.25s ease;
+}
+.custom-cursor__ring.is-hovering {
+  width: 72px;
+  height: 72px;
+  margin: -36px 0 0 -36px;
+  background: #ffffff;
+  border-color: transparent;
+}
+html.has-custom-cursor,
+html.has-custom-cursor * {
+  cursor: none !important;
 }
 @media (pointer: coarse), (prefers-reduced-motion: reduce) {
-  .liquid-cursor { display: none; }
+  .custom-cursor { display: none; }
 }
 
 /* ========================================
