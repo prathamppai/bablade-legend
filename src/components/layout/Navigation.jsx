@@ -263,7 +263,10 @@ export default function Navigation() {
           @media (max-width: 768px) {
             .desktop-nav .nav-links,
             .desktop-nav .nav-social {
-              display: none;
+              display: none !important;
+            }
+            .desktop-nav {
+              padding-right: 1rem !important;
             }
             .mobile-menu-btn {
               display: flex !important;

@@ -40,7 +40,9 @@ export default function PhotoRibbon({ photos }) {
         const r = card.getBoundingClientRect()
         const centre = r.left + r.width / 2
         const d = Math.max(-1.5, Math.min(1.5, (centre - vw / 2) / (vw / 2)))
-        card.style.transform = `rotateY(${(-d * 28).toFixed(2)}deg) translateZ(${(-Math.abs(d) * 140).toFixed(1)}px)`
+        const angle = vw < 640 ? 22 : 28
+        const depth = vw < 640 ? 90 : 140
+        card.style.transform = `rotateY(${(-d * angle).toFixed(2)}deg) translateZ(${(-Math.abs(d) * depth).toFixed(1)}px)`
       })
     }
 

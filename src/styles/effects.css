@@ -247,3 +247,35 @@
   transform-origin: left center;
   transform: scaleX(0);
 }
+
+/* ========================================
+   Mobile refinements
+   ======================================== */
+@media (max-width: 768px) {
+  .theme-toggle {
+    top: auto;
+    bottom: 1rem;
+    right: 1rem;
+  }
+}
+@media (max-width: 640px) {
+  .photo-ribbon__card {
+    height: auto;
+    width: 78vw;
+    border-radius: 14px;
+  }
+  .photo-ribbon__track {
+    gap: 1.25rem;
+    padding: 0 11vw;
+  }
+  .photo-ribbon__meta {
+    bottom: 1.25rem;
+  }
+  .hero__photo { min-height: 52vh; }
+}
+@media (max-width: 768px) {
+  .photo-ribbon__meta { right: 9.5rem; }
+}
+@media (max-width: 768px) {
+  footer { padding-bottom: 5rem !important; }
+}
